@@ -1,0 +1,8 @@
+{
+  "name": "Taobao Lens 1.0",
+  "description": "A next-generation AI-powered Taobao search engine featuring high-accuracy image search and intelligent product discovery without VPN restrictions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
